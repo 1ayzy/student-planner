@@ -1,0 +1,95 @@
+QWidget { color: %(fg)s; font-size: 13px; }
+QMainWindow, QDialog, QWidget#page, QCalendarWidget QWidget { background: %(bg)s; }
+QFrame#rail { background: %(side)s; border-right: 1px solid %(line)s; }
+QFrame#agenda { background: %(side)s; border-left: 1px solid %(line)s; }
+QLabel { background: transparent; }
+QLabel#heading { font-size: 24px; font-weight: 700; }
+QLabel#section { font-size: 17px; font-weight: 600; }
+QLabel#brand { font-size: 15px; font-weight: 700; }
+QLabel#caption { font-size: 11px; font-weight: 600; color: %(muted)s; letter-spacing: 1px; }
+QLabel#secondary { color: %(muted)s; font-size: 12px; }
+QLabel#badge { background: %(tint)s; color: %(active)s; padding: 3px 8px; border-radius: 9px; font-weight: 600; }
+QPushButton, QToolButton {
+    background: %(panel)s; border-radius: 8px; border: 1px solid %(line)s;
+    padding: 7px 12px; font-weight: 500;
+}
+QPushButton:hover, QToolButton:hover { background: %(hover)s; }
+QPushButton#primary, QDialogButtonBox QPushButton:default {
+    background: %(accent)s; color: %(on)s; font-weight: 600; border: 1px solid transparent;
+}
+QPushButton#primary:hover { background: %(bright)s; }
+QPushButton#nav, QPushButton#plain, QPushButton#segment {
+    color: %(muted)s; border: 1px solid transparent; background: transparent;
+}
+QPushButton#nav { text-align: left; padding: 9px 10px; font-size: 14px; }
+QPushButton#plain { padding: 5px; }
+QPushButton#segment { padding: 6px 10px; }
+QPushButton#nav:hover, QPushButton#segment:hover, QPushButton#plain:hover { background: %(hover)s; color: %(fg)s; }
+QPushButton#nav:checked, QPushButton#segment:checked { background: %(tint)s; color: %(active)s; font-weight: 600; }
+QPushButton#danger { color: %(red)s; }
+QLineEdit, QComboBox, QSpinBox, QDateEdit, QPlainTextEdit, QTextEdit {
+    background: %(panel)s; border: 1px solid %(line)s; padding: 7px 9px; border-radius: 7px;
+}
+QComboBox, QDateEdit, QSpinBox { padding-right: 22px; }
+QComboBox::down-arrow, QDateEdit::down-arrow { image: url("%(arrow)s"); width: 10px; height: 7px; }
+QComboBox::drop-down, QDateEdit::drop-down { border: none; width: 21px; }
+QLineEdit:focus, QPlainTextEdit:focus, QComboBox:focus, QDateEdit:focus, QSpinBox:focus { border: 1px solid %(accent)s; }
+QWidget:disabled { color: %(dim)s; }
+QTableView, QListWidget { background: %(bg)s; border: 1px solid %(line)s; border-radius: 10px;
+    selection-background-color: %(tint)s; selection-color: %(fg)s; outline: 0; gridline-color: %(line)s; }
+QTableView::item { padding: 3px; border-bottom: 1px solid %(line)s; }
+QTableWidget#assessments::item:selected { background: %(tint)s; color: %(fg)s; }
+QTableView::item:hover, QListWidget::item:hover { background: %(hover)s; }
+QHeaderView::section { background: %(panel)s; color: %(muted)s; font-weight: 600; padding: 9px; border: none; }
+QListWidget#rows, QListWidget#subjects { border: none; background: transparent; }
+QListWidget#subjects::item { padding: 7px; color: %(muted)s; border-radius: 7px; }
+QListWidget#subjects::item:selected { background: %(hover)s; color: %(fg)s; }
+QListWidget#rows::item { padding: 0; }
+QToolTip { background: %(panel)s; color: %(fg)s; border: 1px solid %(line)s; padding: 5px; }
+QMenu, QComboBox QAbstractItemView {
+    background: %(menu)s; color: %(fg)s; border: 1px solid %(menu_line)s;
+    border-radius: 13px; padding: 6px;
+}
+QMenu::item { padding: 8px 26px; border-radius: 7px; background: transparent; }
+QMenu::item:selected { background: %(tint)s; color: %(fg)s; }
+QMenu::separator { height: 1px; background: %(line)s; margin: 5px 8px; }
+QFrame#comboPopup { background: transparent; padding:0; border:none; }
+QComboBox QAbstractItemView {
+    outline:none;
+    selection-background-color: %(tint)s; selection-color: %(fg)s;
+}
+QComboBox QAbstractItemView::item { padding: 7px 8px; border-radius: 7px; }
+QComboBox QAbstractItemView::item:selected {background:%(tint)s; color:%(fg)s;}
+QGroupBox { font-weight: 600; border: 1px solid %(line)s; border-radius: 10px; margin-top: 12px; padding: 15px 10px 8px; }
+QGroupBox::title { subcontrol-origin: margin; left: 12px; padding: 0 5px; }
+QProgressBar { border: 0; background: %(hover)s; border-radius: 4px; text-align: center; }
+QProgressBar::chunk { background: %(accent)s; border-radius: 4px; }
+QScrollBar:vertical { width: 8px; background: transparent; }
+QScrollBar::handle:vertical { background: %(line)s; border-radius: 4px; min-height: 28px; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }
+QScrollArea { border: none; background: transparent; }
+
+QSplitter::handle:horizontal { background: %(line)s; margin: 0 2px; border-radius: 1px; }
+QSplitter::handle:horizontal:hover, QSplitter::handle:horizontal:pressed { background: %(accent)s; }
+QSplitter::handle:vertical { background: %(line)s; border-radius: 4px; margin: 2px 0; }
+QSplitter::handle:vertical:hover, QSplitter::handle:vertical:pressed { background: %(accent)s; }
+QFrame#target { background: %(tint)s; border-radius: 9px; }
+QCheckBox::indicator { width: 15px; height: 15px; border: 2px solid %(active)s; border-radius: 5px; background: %(panel)s; }
+QCheckBox::indicator:checked { background: %(accent)s; border-color: %(accent)s; image:url("%(tick)s"); }
+QAbstractButton { outline: none; }
+QPushButton#filters { padding: 6px 19px 6px 9px; }
+QPushButton#filters::menu-indicator { image:url("%(arrow)s"); width: 9px; height: 6px; subcontrol-position: center right; right: 6px; }
+QPushButton#trash { text-align:left; color:%(red)s; background:transparent; border: 1px solid transparent; padding: 7px 10px; font-size:14px; }
+QPushButton#trash:hover { background:%(hover)s; }
+QPushButton#trash[over="true"] { border-color:%(red)s; background:%(hover)s; }
+
+QListWidget#collection {background:transparent; border:none; outline:none;}
+QListWidget#collection::item {border-radius:10px; margin:1px 0;}
+QListWidget#collection::item:selected {background:%(tint)s;color:%(active)s;}
+QLabel#rowTitle {font-size:14px;font-weight:600;}
+QTableWidget#assessments {border:none;background:transparent;}
+QTableWidget#assessments::item {padding:5px;border-bottom:1px solid %(line)s;}
+QTableWidget#assessments QHeaderView::section {background:%(bg)s;color:%(muted)s;border-bottom:1px solid %(line)s;}
+QMessageBox QLabel {font-size:14px; padding:6px;}
+QMessageBox QPushButton {min-width:65px;}
+QLabel#tutorialText { font-size: 14px; }

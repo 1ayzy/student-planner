@@ -1,0 +1,3 @@
+6c10291d2b94ecc25b2c0367dede737a9dd519c96bd511482933d06cc231083c  StudentPlanner-0.11.0-Windows-x64.zip
+ae1cc557eeaab6bd6acd6f9aced77daab230c8d9241d32486c892c4939fc90d0  StudentPlanner-0.11.0-macOS-arm64.zip
+311d8f6dd98db06908aa6bb489bc07f205638f8d9e68b0680871f8d180d86741  StudentPlanner-0.11.0-Linux-x64.tar.gz

@@ -1,0 +1,35 @@
+# Private planner data, attachments and semester backups
+/data/
+/backups/
+data.json
+settings.json
+.env
+.env.*
+!.env.example
+
+# Local environments and caches
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+build/
+dist/
+/build.spec
+/packaging/downloads/
+/packaging/Planner.iconset/
+/packaging/Planner.icns
+/packaging/planner.ico
+/packaging/planner.res
+/packaging/StudentPlanner
+/packaging/StudentPlanner.exe
+/packaging/zig-*/
+/packaging/pyinstaller-cache/
+/packaging/*.spec
+/packaging/*.log
+/packaging/unused/
+/packaging/macbuild/
